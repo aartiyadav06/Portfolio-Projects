@@ -90,7 +90,7 @@ Use filters to explore different aspects of the data (e.g., by pizza category, s
 ## Key Insights
 
 - **Total Revenue:** $817,860.05
-- **Average Order Value:** $38.30
+- **Average Order Value:** $38.31
 - **Total Pizzas Sold:** 49,574
 - **Total Orders:** 21,350
 - **Average Pizzas Per Order:** 2.32
