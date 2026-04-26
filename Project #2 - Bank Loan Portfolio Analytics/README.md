@@ -134,7 +134,7 @@ A detailed dashboard offering a deeper view of:
 ## SQL Queries
 Open:
 
-`SQL Query Bank Loan Report.pdf`
+[SQL Query Bank Loan Report.pdf](./SQL%20Query%20Bank%20Loan%20Report.pdf)
 
 This file contains:
 - SQL commands used for analysis
@@ -145,7 +145,7 @@ This file contains:
 ## Power BI Dashboard
 Open:
 
-`Bank Loan Analysis.pbix`
+[Bank Loan Analysis.pbix](./Bank%20Loan%20Analysis%20Queries.pbix)
 
 Use filters and slicers to explore:
 - State
